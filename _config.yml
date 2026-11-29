@@ -22,9 +22,9 @@ author: YT
 navbar-links:
   About Me: "aboutme"
   Blotter:
-    - AI: "https://ooooyt.com/ai/"
-    - Hi Way: "https://ooooyt.com/hiway/"
-  Undertone: "https://ooooyt.com/undertone/"
+    - AI: "https://oooyt.com/ai/"
+    - Hi Way: "https://oooyt.com/hiway/"
+  Undertone: "https://oooyt.com/undertone/"
 
 ################
 # --- Logo --- #
@@ -50,7 +50,7 @@ round-avatar: true
 # You can change the order that they show up on the page by changing the order here.
 # Uncomment the links you want to show and add your information to each one.
 social-network-links:
-  email: "not-really-active@ooooyt.com"
+  email: "not-really-active@oooyt.com"
   rss: true
 #  facebook: deanattali
   github: ooooyt
@@ -102,7 +102,7 @@ share-links-active:
 
 # How to display the link to your website in the footer
 # Remove this if you don't want a link in the footer
-url-pretty: "Ooooyt.com"
+url-pretty: "oooyt.com"
 
 # Add the website title to the title of every page
 title-on-all-pages: true
